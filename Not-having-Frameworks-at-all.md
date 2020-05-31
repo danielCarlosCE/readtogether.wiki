@@ -6,13 +6,24 @@ We don't have libraries, so we organize our code by using **Folders**. That make
 
 ![](https://github.com/danielCarlosCE/readtogether/blob/master/support-files/no-frameworks/folders.png)
 
-We can have **separate test targets** for each Folder. While working in a specific Folder the developer can create a temporary scheme with a specific test target so they can run tests by typing `Cmd + U`. 
+***
+
+We can have **separate test targets** for each Folder. While working in a specific Folder developers can create a temporary scheme with a specific test target so they can run tests by typing `Cmd + U`. 
 
 ![](https://github.com/danielCarlosCE/readtogether/blob/master/support-files/no-frameworks/schemes.png)
 
-**Code Coverage** seems to be a challenge here. Xcode doesn't provide a way to see coverage for a specific Folder. We can try to use tools like Slather to solve this issue. For example, having a Slather run for each Folder ignoring unrelated files.
+***
+
+**Code Coverage** seems to be a challenge here. Xcode doesn't provide a way to see coverage for a specific Folder. We can try to use tools like Slather to solve this issue. For example, here's the comparison between Xcode total coverage and slather coverage for Persistence Folder
+
+![](https://github.com/danielCarlosCE/readtogether/blob/master/support-files/no-frameworks/coverage.png)
+![](https://github.com/danielCarlosCE/readtogether/blob/master/support-files/no-frameworks/slather.png)
+
+***
 
 With this approach, we can't use **Access Control** on its full. `public` or `open` won't matter much for us. For most cases that can be enough, but it's something to keep in mind. 
+
+***
 
 Opened Questions:
 
